@@ -1,0 +1,14 @@
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\bin\Debug\net9.0\task 2 oop.exe
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\bin\Debug\net9.0\task 2 oop.deps.json
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\bin\Debug\net9.0\task 2 oop.runtimeconfig.json
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\bin\Debug\net9.0\task 2 oop.dll
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\bin\Debug\net9.0\task 2 oop.pdb
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.AssemblyInfoInputs.cache
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.AssemblyInfo.cs
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.csproj.CoreCompileInputs.cache
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.dll
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\refint\task 2 oop.dll
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.pdb
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\task 2 oop.genruntimeconfig.cache
+C:\Users\A7md\source\repos\task 2 oop\task 2 oop\obj\Debug\net9.0\ref\task 2 oop.dll
